@@ -14,8 +14,8 @@ Mask metrics on 114 validation images (459 used for training), 960 px input.
 
 Model: 3.39 M parameters, 7.1 MB (PyTorch), 14.0 MB (ONNX).
 
-![Training curves](results/results.png)
-![Confusion matrix](results/confusion_matrix_normalized.png)
+![Training curves](results/results.svg)
+![Confusion matrix](results/confusion_matrix_normalized.svg)
 ![Predictions on validation images](results/val_batch0_pred.jpg)
 
 ## Limitations
